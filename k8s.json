@@ -1,0 +1,50 @@
+[
+    {
+        "name": "getpods",
+        "code": "kubectl get pods -n ",
+        "keywords": ["kubectl", "get", "pods"],
+        "point": 23
+    },
+    {
+        "name": "describe",
+        "code": "kubectl describe pod  -n ${__namespace__}",
+        "keywords": ["kubectl", "describe", "pod"],
+        "point": 22
+    },
+    {
+        "name": "logs",
+        "code": "kubectl logs  -n ${__namespace__}",
+        "keywords": ["kubectl", "logs"],
+        "point": 13
+    },
+    {
+        "name": "exec",
+        "code": "kubectl exec -it  -n ${__namespace__} -- /bin/bash",
+        "keywords": ["kubectl", "exec", "bash"],
+        "point": 17
+    },
+    {
+        "name": "apply",
+        "code": "kubectl apply -f ",
+        "keywords": ["kubectl", "apply"],
+        "point": 17
+    },
+    {
+        "name": "delete",
+        "code": "kubectl delete pod  -n ${__namespace__}",
+        "keywords": ["kubectl", "delete", "pod"],
+        "point": 20
+    },
+    {
+        "name": "scale",
+        "code": "kubectl scale deployment  -n ${__namespace__} --replicas=${__count__}",
+        "keywords": ["kubectl", "scale", "deployment"],
+        "point": 27
+    },
+    {
+        "name": "ctx",
+        "code": "kubectl config use-context ",
+        "keywords": ["kubectl", "context", "switch"],
+        "point": 30
+    }
+]
